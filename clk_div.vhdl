@@ -18,7 +18,7 @@ end clk_div;
 architecture rtl of clk_div is
 	function clog2(n : integer) return integer is
 		variable result	:	integer := 0;
-		variable val1	:	integer := n - 1;
+		variable remaining	:	integer := n - 1;
 	begin
 		while remaining > 0 loop
 			remaining := remaining / 2;
